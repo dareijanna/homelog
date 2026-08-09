@@ -108,9 +108,13 @@
         tyhjennaObs();
     }
 
+    function tyhjennaHaku() {
+        document.getElementById('merkinta').value = '';
+    }
 
     document.getElementById('laskuriidealisointi').addEventListener('click', inkrementoilaskuriidealisointi);
-    document.getElementById('merkinta1').addEventListener('click', paivitaObsMerkinta);
+    document.getElementById('paina').addEventListener('click', paivitaObsMerkinta);
     document.getElementById('tyhjenna').addEventListener('click', tyhjennaObs);
     document.getElementById('loki').addEventListener('click', naytaObs);
+    document.getElementById('tyhjaa').addEventListener('click', tyhjennaHaku);
 
