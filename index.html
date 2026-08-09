@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>homelog</title>
+        <style>
+            body {
+                color: black;
+                font-size: 18pt;
+                font-family: Arial, sans-serif;
+                letter-spacing: 0.1cm;
+                margin-top: 50px;       
+                margin-left: 50px;      
+                margin-right: 50px;
+                text-align: center;
+            }
+            button {
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                letter-spacing: 0.08cm;               
+                width: 240px;
+                height: 100px;
+                font-size: 16pt;
+                margin: 5px
+            }
+            .kontaineri {
+                display: flex;
+                justify-content: left;
+                align-content: left;
+                line-height: 0.7px ;
+            }
+            .info {
+                justify-content: center;
+                align-content: center;
+                line-height: 0.7px ;
+                font-family: Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+                letter-spacing: 0.08cm;               
+                font-size: 10pt;
+                color: darkgrey;
+                margin: 5px
+            }
+            .pienipainike {
+                letter-spacing: 0.07cm;           
+                width: 150px;
+                height: 55px;
+                font-size: 12pt;
+                margin: 10px
+            }            
+            .merkinta {
+                letter-spacing: 0.07cm;           
+                width: 250px;
+                height: 50px;
+                font-size: 11pt;
+                margin: 10px
+            }     
+        </style>
+    </head>
+    <body align="center">
+
+        <span align="center" class="kontaineri">
+
+            <button id="laskuriidealisointi">Kellonaika</button>
+            <br />
+            &ensp; &ensp; 
+            <button id="tyhjenna" class="pienipainike">Puhdista</button>
+            &ensp; &ensp; 
+            <button id="loki" class="pienipainike">Loki</button>
+        </span>
+             <br />
+            <br />
+       
+        <span align="center" class="kontaineri">
+            <input type="text" id="merkinta" class="merkinta"></input>
+            <button id="merkinta1" class="pienipainike">Tallenna</button>
+            <br />
+        </span>        
+        <br />
+ 
+        <br />
+        <span align="center" id="aikaloki" style="width:800;overflow:hidden;cursor:pointer;padding: 10px; word-break: break-all; word-wrap: break-word; display:flex; justify-content: center; align-content: center;display:inline-block;white-space: pre-line">
+        </span>
+        <br />
+        <br />
+
+        <span align="center" class="info"><b>homelog Maailman pienin tietokanta!</b> Pidä kirjaa mistä vaan, tallenna ruokapäiväkirjaa tai kellonajat kun näit revontulia! Tietokanta säilyy puhelimessa rajattomasti DuckDuckGo ja Firefox selaimissa. Puhdista tietokanta puhdista-painikkeesta.
+        </span>
+        <br />
+        <br />
+    </body>
+    <script src="./js.js"></script>
+</html>
